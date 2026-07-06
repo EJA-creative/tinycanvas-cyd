@@ -1,0 +1,7 @@
+TinyCanvas_CYD/secrets.h
+build/
+*.bin
+*.elf
+*.map
+*.tmp
+.DS_Store
